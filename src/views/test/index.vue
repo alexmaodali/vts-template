@@ -8,7 +8,9 @@
     <div class="grid grid-cols-4 gap-x-10">
       <div class="w-[200px] h-[200px] rounded-md bg-[#00AEEC] flex items-center justify-center text-2xl">DaisyUI</div>
       <div class="w-[200px] h-[200px] rounded-md bg-[#ecd45c] flex items-center justify-center text-2xl">Pinia</div>
-      <div class="w-[200px] h-[200px] rounded-md bg-[#00AEEC] flex items-center justify-center text-2xl">section1</div>
+      <div class="w-[200px] h-[200px] rounded-md bg-[#25c513ce] flex items-center justify-center text-2xl">
+        <el-button type="primary"><el-icon><Menu /></el-icon> ElementPlus</el-button>
+      </div>
       <div class="w-[200px] h-[200px] rounded-md bg-[#00AEEC] flex items-center justify-center text-2xl">section1</div>
     </div>
   </div>

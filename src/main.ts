@@ -4,10 +4,15 @@ import router from '@/router'
 import '@/assets/css/global.css'
 import '@/assets/css/daisyui.css'
 import pinia from './utils/pinia'
+import ElementPlus from 'element-plus'
+import 'element-plus/dist/index.css'
+import useElementPlusIconsVue from './utils/use-element-icon'
 
 const app = createApp(App)
 
 app.use(pinia)
 app.use(router)
+app.use(ElementPlus)
+useElementPlusIconsVue(app)
 
 app.mount('#app')
