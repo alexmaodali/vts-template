@@ -1,5 +1,5 @@
 <template>
-  <div class="flex items-center justify-center h-[80vh] flex-col space-y-10">
+  <div class="flex items-center justify-center h-[100vh] flex-col space-y-10 bg-[#f4f4f4]">
     <div class="text-[100px] text-[#3af0a1]">SUCCESS</div>
     <div>
       <button @click="increment" class="cursor-pointer bg-white border-[1px] w-[200px] h-[40px] rounded-md">{{ count }}</button>
@@ -14,10 +14,10 @@
       <div class="w-[200px] h-[200px] rounded-md bg-[#e6873f] flex items-center justify-center text-2xl">TypeScript</div>
     </div>
     <div>
-      <el-button @click = "message.primary('普通消息')" type = "primary">普通消息</el-button>
-      <el-button @click = "message.success('成功消息')" type = "success">成功消息</el-button>
-      <el-button @click = "message.warning('警告消息')" type = "warning">警告消息</el-button>
-      <el-button @click = "message.error('错误消息')"   type = "danger" >错误消息</el-button>
+      <el-button @click = "message.primary('普通消息')" type = "primary" size="large">普通消息</el-button>
+      <el-button @click = "message.success('成功消息')" type = "success" size="large">成功消息</el-button>
+      <el-button @click = "message.warning('警告消息')" type = "warning" size="large">警告消息</el-button>
+      <el-button @click = "message.error('错误消息')"   type = "danger"  size="large">错误消息</el-button>
     </div>
   </div>
 </template>

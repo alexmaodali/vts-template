@@ -13,7 +13,7 @@ const app = createApp(App)
 
 app.use(pinia)
 app.use(router)
-app.use(ElementPlus)
+app.use(ElementPlus, { message: { duration: 1000 } })
 useElementPlusIconsVue(app)
 
 app.mount('#app')
