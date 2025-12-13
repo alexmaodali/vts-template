@@ -17,7 +17,7 @@
       <el-button @click = "message.primary('普通消息')" type = "primary" size="large">普通消息</el-button>
       <el-button @click = "message.success('成功消息')" type = "success" size="large">成功消息</el-button>
       <el-button @click = "message.warning('警告消息')" type = "warning" size="large">警告消息</el-button>
-      <el-button @click = "message.error('错误消息')"   type = "danger"  size="large">错误消息</el-button>
+      <el-button @click = "message.error  ('错误消息')" type = "danger"  size="large">错误消息</el-button>
     </div>
   </div>
 </template>
