@@ -1,6 +1,6 @@
 <template>
-  <div>
-    <h1>123</h1>
+  <div class="h-[100px] bg-yellow-200 w-32">
+    <p class="mt-10">123</p>
   </div>
 </template>
 
