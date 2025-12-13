@@ -4,3 +4,15 @@
   padding: 0;
   box-sizing: border-box;
 } */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 鼠标无法选中 */
+.unselectable {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}

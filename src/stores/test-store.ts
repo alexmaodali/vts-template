@@ -1,3 +1,4 @@
+import message from '@/utils/message'
 import { defineStore } from 'pinia'
 import { acceptHMRUpdate } from 'pinia'
 import { computed, ref } from 'vue'
@@ -9,6 +10,7 @@ export const useTestStore = defineStore('testStore', () => {
 
   function increment() {
     count.value++
+    message.success('congratulation!')
   }
 
   return {

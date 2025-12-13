@@ -11,13 +11,20 @@
       <div class="w-[200px] h-[200px] rounded-md bg-[#25c513ce] flex items-center justify-center text-2xl">
         <el-button type="primary"><el-icon><Menu /></el-icon> ElementPlus</el-button>
       </div>
-      <div class="w-[200px] h-[200px] rounded-md bg-[#00AEEC] flex items-center justify-center text-2xl">section1</div>
+      <div class="w-[200px] h-[200px] rounded-md bg-[#e6873f] flex items-center justify-center text-2xl">TypeScript</div>
+    </div>
+    <div>
+      <el-button @click = "message.primary('普通消息')" type = "primary">普通消息</el-button>
+      <el-button @click = "message.success('成功消息')" type = "success">成功消息</el-button>
+      <el-button @click = "message.warning('警告消息')" type = "warning">警告消息</el-button>
+      <el-button @click = "message.error('错误消息')"   type = "danger" >错误消息</el-button>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import { useTestStore } from '@/stores/test-store'
+import message from '@/utils/message';
 import { storeToRefs } from 'pinia'
 
 const testStore = useTestStore()

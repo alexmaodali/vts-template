@@ -1,0 +1,114 @@
+/* ========== 全局默认样式（所有消息共用） ========== */
+.custom-message {
+  /* 通用尺寸：适度加宽适配内容大字体 */
+  width: 420px !important;
+  min-height: 90px !important;
+  padding: 20px 28px !important;
+  /* 通用视觉：圆角、增强阴影、基础字体（仅内容改24px） */
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+  font-size: 15px !important; /* 保持容器基础字号，仅内容单独改 */
+  /* 布局：垂直居中 */
+  display: flex !important;
+  align-items: center !important;
+  /* 确保所有类型都有边框 */
+  border: 1px solid transparent !important;
+}
+
+/* 消息内容核心样式：字体24px */
+.custom-message .el-message__content {
+  font-size: 24px !important; /* 仅消息内容字体设为24px */
+  line-height: 32px !important; /* 适配24px字体的行高，保证可读性 */
+  margin-left: 16px !important; /* 加大图标与文本间距，适配大尺寸 */
+  flex: 1 !important; /* 文本占满剩余空间 */
+}
+
+/* 图标通用样式（同步放大，匹配24px内容字体） */
+.custom-message .el-icon {
+  font-size: 32px !important; /* 图标放大，与24px内容字体视觉匹配 */
+  flex-shrink: 0 !important; /* 图标不压缩 */
+}
+
+/* ========== 类型专属样式（不同类型差异化） ========== */
+/* 成功消息：绿色系 - 边框与文字/图标同色 */
+.custom-message--success {
+  background-color: #f0f9eb !important;
+  border-color: #52c41a !important;
+  color: #52c41a !important;
+}
+.custom-message--success .el-icon {
+  color: #52c41a !important;
+}
+
+/* 警告消息：黄色系 - 边框与文字/图标同色 */
+.custom-message--warning {
+  background-color: #fffbe6 !important;
+  border-color: #faad14 !important;
+  color: #faad14 !important;
+}
+.custom-message--warning .el-icon {
+  color: #faad14 !important;
+}
+
+/* 信息消息：蓝色系 - 边框与文字/图标同色 */
+.custom-message--info {
+  background-color: #e6f4ff !important;
+  border-color: #1890ff !important;
+  color: #1890ff !important;
+}
+.custom-message--info .el-icon {
+  color: #1890ff !important;
+}
+
+/* 错误消息：红色系 - 边框与文字/图标同色 */
+.custom-message--error {
+  background-color: #fff2f0 !important;
+  border-color: #f5222d !important;
+  color: #f5222d !important;
+}
+.custom-message--error .el-icon {
+  color: #f5222d !important;
+}
+
+/* 主色调消息（primary）：深蓝色系 - 边框与文字/图标同色 */
+.custom-message--primary {
+  background-color: #e8f4f8 !important;
+  border-color: #1565c0 !important;
+  color: #1565c0 !important;
+}
+.custom-message--primary .el-icon {
+  color: #1565c0 !important;
+}
+
+/* ========== 响应式适配（可选） ========== */
+@media (max-width: 768px) {
+  .custom-message {
+    width: 90% !important;
+    min-height: 80px !important;
+    padding: 18px 24px !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) !important;
+  }
+  /* 移动端内容字体适度减小，避免溢出 */
+  .custom-message .el-message__content {
+    font-size: 20px !important;
+    line-height: 28px !important;
+    margin-left: 14px !important;
+  }
+  .custom-message .el-icon {
+    font-size: 24px !important; /* 移动端图标同步缩小 */
+  }
+}
+
+/* 超大尺寸消息（适配24px内容字体） */
+.message-large {
+  width: 480px !important;
+  min-height: 100px !important;
+}
+.message-large .el-message__content {
+  font-size: 26px !important; /* 超大尺寸内容字体略大，保持层级 */
+}
+
+/* 粗体文本 */
+.message-bold .el-message__content {
+  font-weight: 600 !important;
+}

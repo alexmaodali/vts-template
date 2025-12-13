@@ -5,6 +5,7 @@ import '@/assets/css/global.css'
 import '@/assets/css/daisyui.css'
 import pinia from './utils/pinia'
 import ElementPlus from 'element-plus'
+import '@/assets/css/el-custom-message.css'
 import 'element-plus/dist/index.css'
 import useElementPlusIconsVue from './utils/use-element-icon'
 
