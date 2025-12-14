@@ -12,9 +12,13 @@ export default defineConfig({
     vue(),
     tailwindcss(),
     AutoImport({
+      imports: ['vue'],
+      dts: resolve(__dirname, 'src/auto-imports.d.ts'),
+      include: [/\.[tj]sx?$/, /\.vue$/, /\.vue\?vue/, /\.md$/],
       resolvers: [ElementPlusResolver()]
     }),
     Components({
+      dts: resolve(__dirname, 'src/components.d.ts'),
       resolvers: [ElementPlusResolver()]
     })
   ],
@@ -22,6 +26,8 @@ export default defineConfig({
     alias: {
       '@': resolve(__dirname, 'src')
     }
+    // 指定扩展名 导入文件时可省略后缀
+    // extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue']
   },
   server: {
     // port: 5000,
