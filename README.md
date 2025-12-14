@@ -16,6 +16,8 @@
 
 ```shell
 git clone https://gitee.com/alexmaodali/vts-template.git
+npm install
+npm run dev
 ```
 
 ## 相关项目
