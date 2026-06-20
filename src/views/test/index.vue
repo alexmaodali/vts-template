@@ -12,6 +12,7 @@
         <el-button type="primary"><el-icon><Menu /></el-icon> ElementPlus</el-button>
       </div>
       <div class="w-[200px] h-[200px] rounded-md bg-[#e6873f] flex items-center justify-center text-2xl">TypeScript</div>
+      <div class="w-[200px] h-[200px] rounded-md bg-[#e6873f] flex items-center justify-center text-2xl"><Camera /></div>
     </div>
     <div>
       <el-button @click = "message.primary('普通消息')" type = "primary" size="large">普通消息</el-button>
@@ -25,6 +26,7 @@
 <script setup lang="ts">
 import { useTestStore } from '@/stores/test-store'
 import message from '@/utils/message';
+import { Camera } from '@lucide/vue';
 import { storeToRefs } from 'pinia'
 
 const testStore = useTestStore()
